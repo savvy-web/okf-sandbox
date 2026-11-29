@@ -1,0 +1,34 @@
+{
+	"name": "@savvy-web/okf-sandbox",
+	"version": "0.0.0",
+	"private": true,
+	"description": "A public sandbox twin of savvy-web/okf: test OKF bundles for dogfooding mounted bundles with okfit. Nothing here is real knowledge.",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/savvy-web/okf-sandbox.git"
+	},
+	"type": "module",
+	"scripts": {
+		"validate": "bash .github/scripts/validate-bundles.sh"
+	},
+	"devDependencies": {
+		"@okfit/plugin": "^0.6.1"
+	},
+	"engines": {
+		"node": ">=24.11.0"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.21.0",
+			"onFail": "download"
+		},
+		"runtime": [
+			{
+				"name": "node",
+				"version": "26.13.1",
+				"onFail": "ignore"
+			}
+		]
+	}
+}
