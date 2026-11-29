@@ -46,6 +46,8 @@ pnpm validate
 
 This runs `okfit validate` on every bundle, as the `Validate` workflow does.
 
+When you move `@okfit/plugin` to a new release, `pnpm install` may add that release's packages to `minimumReleaseAgeExclude` in `pnpm-workspace.yaml`. Commit that file with the lockfile, or the workflow's frozen install refuses it.
+
 ## Pull requests from forks
 
 The repository is public, so anyone can open a pull request from a fork. `Validate` runs on it with a read-only token and no secret. Nothing merges without someone with write access asking for it.
