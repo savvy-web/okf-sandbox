@@ -1,0 +1,25 @@
+# Runs `okfit validate` on every bundle: each top-level directory that holds an okfit.toml. The organization ruleset
+# checks-okf requires the check by its name, `Validate`, on a pull request into main, and the merge queue asks for it
+# again on each queued pull request (merge_group), tested on top of the ones ahead of it. So the job name and both
+# triggers are part of the contract with savvy-web/infra (tofu/github); change them there first.
+#
+# A change to this file, or to anything under .github/, needs an approval from platform-approvers.
+name: Validate
+
+on:
+  pull_request:
+  merge_group:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: savvy-web/silk-runtime-action@v2
+      - name: Validate each bundle
+        run: bash .github/scripts/validate-bundles.sh
