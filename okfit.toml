@@ -1,0 +1,12 @@
+#:schema https://raw.githubusercontent.com/spencerbeggs/okfit/main/schemas/1.0/config.json
+
+[bundle_set]
+discover = ["*/okfit.toml"]
+
+# How to contribute to this knowledge repository: the rules its merge queue enforces.
+[contribute]
+flow = "pull-request"
+branch = "okf/{topic}"
+merge = "auto-squash"
+signed = true
+needs_approval = [".github/**", "**/okfit.toml"]

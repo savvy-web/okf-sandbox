@@ -1,0 +1,5 @@
+#:schema https://raw.githubusercontent.com/spencerbeggs/okfit/main/schemas/1.0/config.json
+
+[bundle]
+path = "."
+profile = "software-project"

@@ -6,9 +6,10 @@ A public sandbox twin of [savvy-web/okf](https://github.com/savvy-web/okf), Savv
 
 ## Layout
 
-One directory per bundle at the top level, each with its own `okfit.toml` whose `[bundle] path` is `"."`:
+One directory per bundle at the top level, each with its own `okfit.toml` whose `[bundle] path` is `"."`. The root `okfit.toml` describes no bundle of its own: it tells a project that mounts this repository where the bundles are.
 
 ```text
+okfit.toml          [bundle_set] discover = ["*/okfit.toml"]
 alpha/      okfit.toml
 beta/       okfit.toml
 ```
