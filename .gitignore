@@ -1,2 +1,7 @@
 **/.DS_Store
 **/node_modules
+
+# okfit: local config overrides, never committed
+/.okfit.local.toml
+/okfit.local.toml
+/.config/okfit.local.toml
