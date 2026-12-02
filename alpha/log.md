@@ -3,3 +3,4 @@
 ## 2026-11-30
 
 * Initialized the bundle with the software-project profile
+* Added alpha
