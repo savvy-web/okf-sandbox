@@ -12,3 +12,5 @@ A widget is the invented object the sandbox's test concepts refer to. It has no 
 The dogfood run of submit one added this sentence.
 
 Consumer B added this sentence (2a).
+
+Settle dogfood step 1, consumer A.
