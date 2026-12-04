@@ -20,3 +20,5 @@ This bundle owns the invented glossary of the sandbox. The sibling bundle `beta`
 Holding real knowledge. Every concept here is invented test data, and the repository will be deleted when the mounted-bundle work is done.
 
 Consumer C added this sentence (2b).
+
+Settle dogfood step 1, consumer B.
