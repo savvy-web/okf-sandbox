@@ -3,6 +3,7 @@
 ## 2026-12-02
 
 * Updated Widget
+* Updated alpha
 
 ## 2026-11-30
 
