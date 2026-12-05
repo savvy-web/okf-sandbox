@@ -12,7 +12,9 @@
 		"validate": "bash .github/scripts/validate-bundles.sh"
 	},
 	"devDependencies": {
-		"@okfit/plugin": "^0.6.1"
+		"@okfit/plugin": "catalog:okfit",
+		"@savvy-web/silk": "catalog:silk",
+		"@vitest-agent/plugin": "catalog:vitest-agent"
 	},
 	"engines": {
 		"node": ">=24.11.0"
